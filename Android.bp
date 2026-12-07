@@ -13,6 +13,7 @@ soong_namespace {
 cc_prebuilt_library_shared {
     name: "eglSubDriverAndroid",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -79,6 +80,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libEGL_adreno",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -125,6 +127,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libGLESv1_CM_adreno",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -169,6 +172,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libGLESv2_adreno",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -217,6 +221,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libq3dtools_adreno",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -259,6 +264,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libq3dtools_esx",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -301,6 +307,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vulkan.adreno",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -367,6 +374,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libC2D2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -408,6 +416,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libCB",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -467,6 +476,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libOpenCL",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -506,6 +516,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libadreno_utils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -543,6 +554,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libadsp_default_listener",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -582,6 +594,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libadsprpc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -631,6 +644,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libc2d30_bltlib",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -672,6 +686,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcdsp_default_listener",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -711,6 +726,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcdsprpc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -760,6 +776,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcdsprpc_system",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -809,6 +826,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdiag",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -848,6 +866,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdsutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -893,6 +912,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libgsl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -938,6 +958,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libidl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -973,6 +994,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libllvm-glnext",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1012,6 +1034,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libllvm-qcom",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1047,6 +1070,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmdmdetect",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1089,6 +1113,7 @@ cc_prebuilt_library_shared {
     name: "libmmosal_vendor",
     stem: "libmmosal",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1130,6 +1155,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1179,6 +1205,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi_cci",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1222,6 +1249,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi_client_helper",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1273,6 +1301,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi_client_qmux",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1320,6 +1349,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi_common_so",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1359,6 +1389,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi_csi",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1402,6 +1433,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmi_encdec",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1441,6 +1473,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqmiservices",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1478,6 +1511,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libvpphvx",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1519,6 +1553,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libvpplibrary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1574,6 +1609,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.dsp@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1617,6 +1653,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.vpp@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1660,6 +1697,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.vpp@1.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1705,6 +1743,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.vpp@1.3",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1752,6 +1791,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth_audio@2.1-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1788,6 +1828,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libFileMux_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1816,6 +1857,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libadpcmdec",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1840,6 +1882,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libbluetooth_audio_session_qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1872,6 +1915,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libbluetooth_audio_session_qti_2_1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1906,6 +1950,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmmrtpdecoder_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1934,6 +1979,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmmrtpencoder_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1962,6 +2008,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcodec2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -1993,6 +2040,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "librice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2015,6 +2063,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsmwrapper",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2041,6 +2090,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libvppclient",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2077,6 +2127,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdcodecv4l2_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2108,6 +2159,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdcommonutils_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2139,6 +2191,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdconfigutils_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2170,6 +2223,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfddisplayconfig_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2200,6 +2254,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdhdcpcp",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2228,6 +2283,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdhdcpservice_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2259,6 +2315,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmminterface_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2286,6 +2343,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmmservice_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2315,6 +2373,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmmsrc_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2357,6 +2416,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmodulehdcpsession",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2388,6 +2448,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdrtsp_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2418,6 +2479,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdsessionmodule",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2449,6 +2511,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdsourcesession_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2486,6 +2549,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdsourcesm_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2526,6 +2590,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcinterface_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2556,6 +2621,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsink_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2583,6 +2649,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsinkinterface_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2614,6 +2681,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsrc_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2645,6 +2713,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsrcinterface_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2676,6 +2745,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdutils_proprietary",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2703,6 +2773,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libasphere",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2730,6 +2801,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libshoebox",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2758,6 +2830,7 @@ cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.wifidisplaysession@1.0_vendor",
     stem: "vendor.qti.hardware.wifidisplaysession@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2786,6 +2859,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2817,6 +2891,7 @@ cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.dpm.api@1.0_vendor",
     stem: "com.qualcomm.qti.dpm.api@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2845,6 +2920,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2873,6 +2949,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2902,6 +2979,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@2.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2932,6 +3010,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2960,6 +3039,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -2989,6 +3069,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3019,6 +3100,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.3",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3050,6 +3132,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "deviceInfoServiceModule",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3083,6 +3166,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "android.hardware.bluetooth@1.0-impl-qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3119,6 +3203,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "android.hardware.gatekeeper@1.0-impl-qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3151,6 +3236,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.dsi.ant@1.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3184,6 +3270,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@4.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3231,6 +3318,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.alarm@1.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3263,6 +3351,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth_sar@1.1-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3296,6 +3385,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.btconfigstore@1.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3328,6 +3418,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.btconfigstore@2.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3360,6 +3451,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.capabilityconfigstore@1.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3393,6 +3485,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.fm@1.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3407,7 +3500,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "liblog",
                 "libutils",
-                "vendor.qti.hardware.fm@1.0_vendor",
+                "vendor.qti.hardware.fm@1.0",
                 "android.hardware.bluetooth@1.0-impl-qti",
                 "libqmi",
                 "libqmiservices",
@@ -3428,6 +3521,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.soter@1.0-impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3463,6 +3557,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imscmservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3496,6 +3591,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsdpl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3529,6 +3625,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsqimf",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3556,6 +3653,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsrcs-v2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3609,6 +3707,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsrcsbaseimpl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3654,6 +3753,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsvtcore",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3687,6 +3787,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsxml",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3714,6 +3815,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-rcsconfig",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3753,6 +3855,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-rtpcommon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3782,6 +3885,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-rtpcore",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3813,6 +3917,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-rtpsl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3845,6 +3950,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-siputility",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3873,6 +3979,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-uceservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -3910,10 +4017,28 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libGPreqcancel",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libGPreqcancel.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libdiag",
+                "liblog",
+                "libQSEEComAPI",
+                "libGPreqcancel_svc",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libGPreqcancel.so",
@@ -3932,7 +4057,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -3940,10 +4065,25 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libGPreqcancel_svc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libGPreqcancel_svc.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libGPreqcancel_svc.so",
@@ -3959,7 +4099,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -3967,10 +4107,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libQSEEComAPI",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libQSEEComAPI.so",
+            ],
+            shared_libs: [
+                "libion",
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libQSEEComAPI.so",
@@ -3987,7 +4143,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -3995,6 +4151,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libbtnv",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4019,6 +4176,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcacertclient",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4048,6 +4206,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcdfw",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4074,6 +4233,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcdfw_remote_api",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4100,6 +4260,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcne",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4156,6 +4317,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcneapiclient",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4191,6 +4353,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcneoplookup",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4217,6 +4380,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libconfigdb",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4245,10 +4409,24 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libcpion",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libcpion.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libion",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libcpion.so",
@@ -4263,7 +4441,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -4271,6 +4449,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdataitems",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4299,6 +4478,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdisp-aba",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4325,6 +4505,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdisplayqos",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4349,6 +4530,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdpmqmihal",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4381,6 +4563,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdpps",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4415,10 +4598,28 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdrmfs",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libdrmfs.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libdiag",
+                "liblog",
+                "libQSEEComAPI",
+                "libxml2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libdrmfs.so",
@@ -4437,7 +4638,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -4445,10 +4646,28 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdrmtime",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libdrmtime.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libdiag",
+                "liblog",
+                "libQSEEComAPI",
+                "libtime_genoff",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libdrmtime.so",
@@ -4467,7 +4686,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -4475,6 +4694,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdsi_netctrl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4512,6 +4732,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libgdtap",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4543,6 +4764,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libhdcpsrm",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4569,10 +4791,27 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libhdr_tm",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libhdr_tm.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libsdm-color",
+                "libtinyxml2_1",
+                "libcutils",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libhdr_tm.so",
@@ -4590,7 +4829,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -4598,6 +4837,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libizat_client_api",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4624,6 +4864,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libizat_core",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4655,6 +4896,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libjnihelper",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4684,10 +4926,27 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libkeymasterdeviceutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libkeymasterdeviceutils.so",
+            ],
+            shared_libs: [
+                "libion",
+                "libcutils",
+                "libQSEEComAPI",
+                "liblog",
+                "libcrypto",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libkeymasterdeviceutils.so",
@@ -4705,7 +4964,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -4713,10 +4972,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libkeymasterutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libkeymasterutils.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libQSEEComAPI",
+                "liblog",
+                "libcrypto",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libkeymasterutils.so",
@@ -4733,7 +5008,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -4741,6 +5016,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "liblbs_core",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4777,6 +5053,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libloc_api_v02",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4808,6 +5085,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libloc_socket",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4836,6 +5114,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "liblocationservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4869,6 +5148,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "liblocationservice_glue",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4903,6 +5183,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "liblowi_client",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4930,6 +5211,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "liblowi_wifihal",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4959,6 +5241,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "liblqe",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -4991,10 +5274,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmdsprpc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libmdsprpc.so",
@@ -5014,7 +5316,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5022,6 +5324,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libminkdescriptor",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5049,6 +5352,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libminksocket",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5076,6 +5380,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libnetmgr",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5106,6 +5411,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libnetmgr_common",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5138,6 +5444,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libnetmgr_nr_fusion",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5170,6 +5477,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libnetmgr_rmnet_ext",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5202,6 +5510,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libnlnetmgr",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5233,10 +5542,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libops",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libops.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libQSEEComAPI",
+                "liblog",
+                "libdrm",
+                "libhidlbase",
+                "libdisplayconfig.qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libops.so",
@@ -5256,7 +5584,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5264,6 +5592,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libpdmapper",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5295,6 +5624,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libpdnotifier",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5325,6 +5655,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libperipheral_client",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5354,6 +5685,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcbor",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5381,6 +5713,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcc_file_agent",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5412,6 +5745,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcmaputils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5438,6 +5772,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcrilFramework",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5466,6 +5801,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqcrildatactl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5492,6 +5828,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqdi",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5525,6 +5862,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqdp",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5556,10 +5894,25 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqisl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libqisl.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libQSEEComAPI",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libqisl.so",
@@ -5575,7 +5928,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5583,6 +5936,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqrtr",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5607,10 +5961,22 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqseed3",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libqseed3.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libqseed3.so",
@@ -5623,7 +5989,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5631,6 +5997,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqsocket",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5655,6 +6022,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libqtikeymaster4",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5690,6 +6058,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "librcc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5718,6 +6087,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libril-qc-hal-qmi",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5822,6 +6192,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libril-qc-logger",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5849,6 +6220,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "librilqmiservices",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -5874,10 +6246,25 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "librpmb",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/librpmb.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libQSEEComAPI",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/librpmb.so",
@@ -5893,7 +6280,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5901,10 +6288,25 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdedrm",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdedrm.so",
+            ],
+            shared_libs: [
+                "libdrm",
+                "libdrmutils",
+                "libdisplaydebug",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libsdedrm.so",
@@ -5920,7 +6322,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5928,10 +6330,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-color",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdm-color.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbinder",
+                "libutils",
+                "libdisplaydebug",
+                "libtinyxml2_1",
+                "libsdmutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libsdm-color.so",
@@ -5951,7 +6372,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5959,10 +6380,24 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-colormgr-algo",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdm-colormgr-algo.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libdisplaydebug",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libsdm-colormgr-algo.so",
@@ -5977,7 +6412,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -5985,10 +6420,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-diag",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdm-diag.so",
+            ],
+            shared_libs: [
+                "libdiag",
+                "libsdmutils",
+                "libbinder",
+                "libdisplaydebug",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libsdm-diag.so",
@@ -6005,7 +6456,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -6013,10 +6464,28 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdm-disp-vndapis",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdm-disp-vndapis.so",
+            ],
+            shared_libs: [
+                "libdisplaydebug",
+                "libqservice",
+                "libbinder",
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libsdm-disp-vndapis.so",
@@ -6035,7 +6504,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -6043,6 +6512,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdmextension",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6071,10 +6541,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsdsprpc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libsdsprpc.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libhardware",
+                "libutils",
+                "vendor.qti.hardware.dsp@1.0",
+                "liblog",
+                "libc",
+                "libcutils",
+                "libion",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libsdsprpc.so",
@@ -6094,7 +6583,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -6102,6 +6591,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsoc_helper",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6127,10 +6617,27 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libssd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libssd.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libdiag",
+                "liblog",
+                "libQSEEComAPI",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libssd.so",
@@ -6148,7 +6655,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -6156,6 +6663,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libsystem_health_mon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6183,10 +6691,24 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libtime_genoff",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libtime_genoff.so",
+            ],
+            shared_libs: [
+                "libc",
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libtime_genoff.so",
@@ -6201,7 +6723,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -6209,10 +6731,22 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libtinyxml2_1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libtinyxml2_1.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libtinyxml2_1.so",
@@ -6225,7 +6759,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     soc_specific: true,
 }
@@ -6233,6 +6767,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libtrustedapploader",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6261,6 +6796,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwms",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6297,6 +6833,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwqe",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6338,6 +6875,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwvhidl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6375,6 +6913,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libxml",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6402,6 +6941,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libxtadapter",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6430,6 +6970,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwvdrmengine",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6462,6 +7003,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "qcrild_librilutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6486,6 +7028,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "qtibus",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6514,6 +7057,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "qtimutex",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6539,6 +7083,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6574,6 +7119,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6612,6 +7158,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6652,6 +7199,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.3",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6694,6 +7242,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.mwqem@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6722,6 +7271,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.slm@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6750,6 +7300,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6779,6 +7330,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6809,6 +7361,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@1.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6840,6 +7393,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6872,6 +7426,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6905,6 +7460,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@3.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6939,6 +7495,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@4.0-service",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -6980,6 +7537,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.gnss@4.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7015,6 +7573,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.alarm@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7043,6 +7602,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth_sar@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7071,6 +7631,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth_sar@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7100,6 +7661,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.cacert@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7128,6 +7690,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.cne.internal.api@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7157,6 +7720,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.cne.internal.constants@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7185,6 +7749,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.cne.internal.server@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7214,6 +7779,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.connection@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7242,6 +7808,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.connection@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7271,6 +7838,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.dynamicdds@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7299,6 +7867,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.iwlan@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7332,6 +7901,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.latency@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7360,6 +7930,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.lce@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7388,6 +7959,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.qmi@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7414,37 +7986,9 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.fm@1.0_vendor",
-    stem: "vendor.qti.hardware.fm@1.0",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.fm@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.mwqemadapter@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7473,6 +8017,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.qccsyshal@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7501,6 +8046,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.am@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7529,6 +8075,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.atcmdfwd@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7557,6 +8104,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7585,6 +8133,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7614,6 +8163,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7644,6 +8194,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.3",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7675,6 +8226,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.4",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7707,6 +8259,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.5",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7740,6 +8293,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.6",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7774,6 +8328,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.7",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7809,6 +8364,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.internal.deviceinfo@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7837,6 +8393,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.lpa@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7865,6 +8422,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.lpa@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7894,6 +8452,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qcrilhook@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7922,6 +8481,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7950,6 +8510,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -7980,6 +8541,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8011,6 +8573,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8043,6 +8606,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.3",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8076,6 +8640,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.4",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8111,6 +8676,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.5",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8147,6 +8713,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.6",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8183,6 +8750,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8211,6 +8779,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8240,6 +8809,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim@1.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8270,6 +8840,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_client@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8298,6 +8869,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_client@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8327,6 +8899,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_client@1.2",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8357,6 +8930,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_server@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8385,6 +8959,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.soter@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8413,6 +8988,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.callcapability@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8441,6 +9017,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.callinfo@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8469,6 +9046,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8499,6 +9077,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8531,6 +9110,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8559,6 +9139,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@1.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8588,6 +9169,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8616,6 +9198,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8645,6 +9228,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.0-service-Impl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8679,6 +9263,7 @@ cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.0_vendor",
     stem: "vendor.qti.imsrtpservice@3.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8707,6 +9292,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.latency@2.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8735,6 +9321,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.latency@2.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8764,6 +9351,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.dpm.api@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8792,6 +9380,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "fm_helium",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8820,6 +9409,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsvideocodec",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8854,6 +9444,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsvt",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8892,6 +9483,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsvtextutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8923,6 +9515,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "lib-imsvtutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8951,6 +9544,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdiag_system",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -8983,6 +9577,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdpmctmgr",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9013,6 +9608,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdpmfdmgr",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9043,6 +9639,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdpmframework",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9076,6 +9673,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libdpmtcm",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9106,6 +9704,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libfm-hci",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9136,6 +9735,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libimscamera_jni",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9164,6 +9764,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libimsmedia_jni",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9195,10 +9796,25 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmmosal",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libmmosal.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libmmosal.so",
@@ -9214,7 +9830,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9222,10 +9838,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmmparser_lite",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libmmparser_lite.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libmmosal",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libmmparser_lite.so",
@@ -9242,7 +9874,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9250,10 +9882,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmmrtpdecoder",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libmmrtpdecoder.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "liblog",
+                "libcutils",
+                "libmmosal",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libmmrtpdecoder.so",
@@ -9270,7 +9918,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9278,10 +9926,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libmmrtpencoder",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libmmrtpencoder.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libmmrtpencoder.so",
@@ -9298,7 +9962,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9306,10 +9970,28 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdavenhancements",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdavenhancements.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libbinder",
+                "libutils",
+                "libgui",
+                "libui",
+                "libstagefright_foundation",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdavenhancements.so",
@@ -9328,7 +10010,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9336,10 +10018,34 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdclient",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdclient.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libbinder",
+                "libgui",
+                "libmmosal",
+                "libinput",
+                "libwfdsinksm",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libwfdmminterface",
+                "libnativewindow",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdclient.so",
@@ -9364,7 +10070,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9372,10 +10078,42 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdcommonutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdcommonutils.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libbinder",
+                "libnl",
+                "libwfdmminterface",
+                "libwfdconfigutils",
+                "libui",
+                "libgui",
+                "libwfddisplayconfig",
+                "libion",
+                "libprocessgroup",
+                "libdng_sdk",
+                "libjpeg",
+                "libpiex",
+                "libpng",
+                "libnativewindow",
+                "libEGL",
+                "libGLESv2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdcommonutils.so",
@@ -9408,7 +10146,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9416,10 +10154,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdconfigutils",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdconfigutils.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libbinder",
+                "libnl",
+                "libwfdmminterface",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdconfigutils.so",
@@ -9439,7 +10196,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9447,10 +10204,30 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfddisplayconfig",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfddisplayconfig.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libutils",
+                "libcutils",
+                "liblog",
+                "vendor.display.config@2.0",
+                "libdisplayconfig.system.qti",
+                "libbinder_ndk",
+                "vendor.qti.hardware.display.config-V12-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfddisplayconfig.so",
@@ -9472,7 +10249,7 @@ cc_prebuilt_library_shared {
         },
     },
     check_elf_files: false,
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9480,10 +10257,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmminterface",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdmminterface.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libwfddisplayconfig",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdmminterface.so",
@@ -9500,7 +10293,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9508,10 +10301,45 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmmsink",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdmmsink.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libmedia",
+                "libaudioclient",
+                "libgui",
+                "libbinder",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libui",
+                "libmmparser_lite",
+                "libmmrtpdecoder",
+                "libcutils",
+                "libwfddisplayconfig",
+                "libhwui",
+                "libwfdmminterface",
+                "libhidlbase",
+                "libhidlmemory",
+                "android.hidl.allocator@1.0",
+                "android.hidl.memory@1.0",
+                "libandroid",
+                "libmediandk",
+                "libaaudio",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdmmsink.so",
@@ -9547,7 +10375,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9555,10 +10383,45 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdmmsrc_system",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdmmsrc_system.so",
+            ],
+            shared_libs: [
+                "libbinder",
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libgui",
+                "libui",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libinput",
+                "libwfdmminterface",
+                "libwfddisplayconfig",
+                "libmedia_helper",
+                "libaudioclient",
+                "libwfdavenhancements",
+                "libhidlbase",
+                "libgralloctypes",
+                "android.hardware.graphics.mapper@4.0",
+                "libvndksupport",
+                "android.hardware.graphics.allocator@4.0",
+                "android.hardware.graphics.allocator-V2-ndk",
+                "libbinder_ndk",
+                "libaudiobase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdmmsrc_system.so",
@@ -9594,7 +10457,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9602,10 +10465,38 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdnative",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdnative.so",
+            ],
+            shared_libs: [
+                "libandroid_runtime",
+                "libui",
+                "libinput",
+                "libnativehelper",
+                "libutils",
+                "liblog",
+                "libwfdclient",
+                "libhidlbase",
+                "libhidlmemory",
+                "libbinder",
+                "libgui",
+                "android.hidl.base@1.0",
+                "android.hidl.token@1.0-utils",
+                "android.hardware.graphics.common@1.0",
+                "android.hardware.graphics.bufferqueue@1.0",
+                "android.hardware.graphics.bufferqueue@2.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdnative.so",
@@ -9634,7 +10525,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9642,10 +10533,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdrtsp",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdrtsp.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libcutils",
+                "libutils",
+                "libmmosal",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libwfdmminterface",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdrtsp.so",
@@ -9665,7 +10575,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9673,10 +10583,45 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdservice.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libbinder",
+                "libgui",
+                "libwfdsinksm",
+                "libmmosal",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libinput",
+                "libwfdmminterface",
+                "libmedia_helper",
+                "libaudioclient",
+                "libaudiobase",
+                "libaudiofoundation",
+                "audioclient-types-aidl-cpp",
+                "android.media.audio.common.types-V5-cpp",
+                "libwfdmmsrc_system",
+                "libwfdavenhancements",
+                "libhidlbase",
+                "vendor.qti.hardware.wifidisplaysession@1.0",
+                "vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdservice.so",
@@ -9712,7 +10657,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9720,10 +10665,38 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdsinksm",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfdsinksm.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libcutils",
+                "libutils",
+                "libwfdrtsp",
+                "libwfduibcinterface",
+                "libwfdmmsink",
+                "libmmosal",
+                "libmedia",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libwfdmminterface",
+                "libmmrtpencoder",
+                "libmmrtpdecoder",
+                "libhidlbase",
+                "libnativewindow",
+                "libmediandk",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfdsinksm.so",
@@ -9752,7 +10725,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9760,10 +10733,28 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcinterface",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfduibcinterface.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libwfduibcsrcinterface",
+                "libwfduibcsinkinterface",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfduibcinterface.so",
@@ -9782,7 +10773,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9790,10 +10781,27 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsink",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfduibcsink.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "libutils",
+                "liblog",
+                "libcutils",
+                "libwfdconfigutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfduibcsink.so",
@@ -9811,7 +10819,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9819,10 +10827,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsinkinterface",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfduibcsinkinterface.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libwfduibcsink",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfduibcsinkinterface.so",
@@ -9842,7 +10869,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9850,10 +10877,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsrc",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfduibcsrc.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "libwfdcommonutils",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libwfdconfigutils",
+                "libwfddisplayconfig",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfduibcsrc.so",
@@ -9873,7 +10919,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9881,10 +10927,29 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfduibcsrcinterface",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/libwfduibcsrcinterface.so",
+            ],
+            shared_libs: [
+                "libmmosal",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libwfduibcsrc",
+                "libwfdcommonutils",
+                "libwfdconfigutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/libwfduibcsrcinterface.so",
@@ -9904,7 +10969,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9912,6 +10977,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.diaghal@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9940,6 +11006,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.fm@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -9968,10 +11035,26 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.wifidisplaysession@1.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/vendor.qti.hardware.wifidisplaysession@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so",
@@ -9988,7 +11071,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -9996,10 +11079,24 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
     target: {
+        android_arm: {
+            srcs: [
+                "proprietary/system_ext/lib/vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
         android_arm64: {
             srcs: [
                 "proprietary/system_ext/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk.so",
@@ -10014,7 +11111,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "64",
+    compile_multilib: "both",
     prefer: true,
     system_ext_specific: true,
 }
@@ -10022,6 +11119,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.0",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -10050,6 +11148,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.1",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     strip: {
         none: true,
     },
@@ -10286,6 +11385,7 @@ prebuilt_etc_xml {
 cc_prebuilt_binary {
     name: "adpl",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10321,6 +11421,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "adsprpcd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10346,6 +11447,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "cdsprpcd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10371,6 +11473,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "cnd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10417,6 +11520,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "cnss-daemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10450,6 +11554,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "dpmQmiMgr",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10486,6 +11591,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "dspservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10517,6 +11623,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "hvdcp_opti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10545,6 +11652,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "android.hardware.bluetooth@1.0-service-qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10556,7 +11664,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libhidlbase",
                 "android.hardware.bluetooth@1.0",
-                "vendor.qti.hardware.fm@1.0_vendor",
+                "vendor.qti.hardware.fm@1.0",
                 "com.dsi.ant@1.0",
                 "vendor.qti.hardware.bluetooth_sar@1.0",
                 "vendor.qti.hardware.bluetooth_sar@1.1",
@@ -10582,6 +11690,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "android.hardware.drm@1.3-service.widevine",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10617,6 +11726,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "android.hardware.gatekeeper@1.0-service-qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10647,6 +11757,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "android.hardware.keymaster@4.1-service-qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10682,6 +11793,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "qcrild",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10712,6 +11824,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.alarm@1.0-service",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10744,6 +11857,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.capabilityconfigstore@1.0-service",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10777,6 +11891,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.hardware.soter@1.0-service",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10806,6 +11921,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vendor.qti.media.c2@1.0-service",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm: {
             srcs: [
@@ -10845,6 +11961,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "ims_rtp_daemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10885,6 +12002,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "imsdatadaemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10921,6 +12039,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "imsqmidaemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10952,6 +12071,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "imsrcsd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -10981,6 +12101,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "irsc_util",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11006,6 +12127,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "loc_launcher",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11035,6 +12157,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "lowi-server",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11067,6 +12190,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "msm_irqbalance",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11094,6 +12218,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "netmgrd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11141,6 +12266,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "nv_mac",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11168,6 +12294,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "pd-mapper",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11200,6 +12327,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "pm-proxy",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11228,6 +12356,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "pm-service",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11262,6 +12391,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "power_off_alarm",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11288,6 +12418,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "qrtr-ns",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11313,6 +12444,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "qseecomd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11342,6 +12474,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "qti",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11377,6 +12510,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "rmt_storage",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11406,6 +12540,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "slim_daemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11445,6 +12580,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "tftp_server",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11472,6 +12608,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "time_daemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11500,6 +12637,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "vppservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11536,6 +12674,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "wfdvndservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm: {
             srcs: [
@@ -11565,6 +12704,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "wifidisplayhalservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm: {
             srcs: [
@@ -11596,6 +12736,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "xtra-daemon",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11634,6 +12775,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "dpmd",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [
@@ -11665,6 +12807,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "wfdservice",
     owner: "xiaomi",
+    allow_undefined_symbols: true,
     target: {
         android_arm64: {
             srcs: [

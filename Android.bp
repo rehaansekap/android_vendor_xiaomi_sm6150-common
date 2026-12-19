@@ -4398,7 +4398,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libbinder",
                 "libdrm",
-                "libtinyxml2-v34",
+                "libtinyxml2",
                 "libhidlbase",
                 "android.frameworks.sensorservice@1.0",
                 "libc++",

@@ -1,0 +1,18 @@
+adreno6xxKit — Adreno 819.0 OpenGL/OpenCL + Mesa Turnip 26.3.2 (64-bit Vulkan)
+============================================================================
+
+Source: adreno6xxKit by Gabriel Neugebauer (GabrielNeugebauer)
+- https://github.com/GabrielNeugebauer/adreno6xxKit-Mesa-26.3.2-adreno819drivers
+- https://github.com/GabrielNeugebauer/adreno6xxKit-recovery
+
+Files in this vendor tree that come from adreno6xxKit:
+- Adreno 819.0 OpenGL ES / OpenCL blobs (egl/*, libCB, libOpenCL,
+  libOpenCL_adreno, libadreno_compiler_cl, libadreno_utils, libgsl,
+  libllvm-glnext, libllvm-qcom, libllvm-qgl) for lib/ and lib64/
+- 32-bit lib/hw/vulkan.adreno.so (Adreno 819.0)
+- 64-bit lib64/hw/vulkan.adreno.so (Mesa Turnip 26.3.2, Vulkan 1.3)
+
+Licenses:
+- Mesa Turnip is part of Mesa (MIT); see LICENSE-mesa.rst in this folder.
+- The Adreno 819.0 driver blobs are proprietary Qualcomm files and are not
+  covered by the Mesa license.

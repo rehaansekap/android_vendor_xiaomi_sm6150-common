@@ -494,3 +494,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_BOOT_JARS += \
     WfdCommon
+
+# adreno6xxKit credits / Mesa license (see adreno6xxkit/)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/sm6150-common/adreno6xxkit/CREDITS.txt:$(TARGET_COPY_OUT_VENDOR)/etc/adreno6xxkit/CREDITS.txt \
+    vendor/xiaomi/sm6150-common/adreno6xxkit/LICENSE-mesa.rst:$(TARGET_COPY_OUT_VENDOR)/etc/adreno6xxkit/LICENSE-mesa.rst

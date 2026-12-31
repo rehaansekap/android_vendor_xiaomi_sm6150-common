@@ -129,6 +129,8 @@ PRODUCT_PACKAGES += \
     libC2D2 \
     libCB \
     libOpenCL \
+    libOpenCL_adreno \
+    libadreno_compiler_cl \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
@@ -141,6 +143,7 @@ PRODUCT_PACKAGES += \
     libgsl \
     libidl \
     libllvm-glnext \
+    libllvm-qgl \
     libllvm-qcom \
     libmdmdetect \
     libmmosal_vendor \

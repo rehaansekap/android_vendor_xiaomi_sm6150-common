@@ -9852,6 +9852,11 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    // Prebuilt blob has DT_NEEDED libaudiofoundation.so and
+    // android.media.audio.common.types-V5-cpp.so, but declaring them in
+    // shared_libs conflicts with libaudioclient (audio.common.types V6-cpp).
+    // Skip the ELF check; both libraries are provided by the platform.
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
